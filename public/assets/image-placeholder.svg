@@ -1,0 +1,14 @@
+<!-- AUTO-COMMENT: Fichier public\assets\image-placeholder.svg - image vectorielle. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Image produit indisponible">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ece0d2"/>
+      <stop offset="100%" stop-color="#c59067"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <circle cx="600" cy="320" r="160" fill="#fff3e5" opacity="0.65"/>
+  <path d="M430 510c60-70 280-70 340 0" fill="none" stroke="#6f2c16" stroke-width="22" stroke-linecap="round"/>
+  <text x="600" y="690" text-anchor="middle" font-size="52" font-family="Palatino, serif" fill="#5b2715">LA VIGNE</text>
+  <text x="600" y="740" text-anchor="middle" font-size="28" font-family="Arial, sans-serif" fill="#5b2715">Image non disponible</text>
+</svg>

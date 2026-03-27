@@ -1,0 +1,14 @@
+# Fichiers de configuration locaux (base de données)
+config/Database.php
+
+# Dossiers systèmes
+.DS_Store
+Thumbs.db
+
+# Environnements locaux
+.vscode/
+.idea/
+
+# Logs et fichiers temporaires
+*.log
+*.tmp

@@ -1,0 +1,1 @@
+user|a:8:{s:2:"id";i:1;s:3:"nom";s:5:"Admin";s:6:"prenom";s:5:"Resto";s:5:"email";s:17:"admin@lavigne.com";s:9:"telephone";N;s:8:"password";s:60:"$2y$12$0P1TtAadBdmfxmtBUQcvvOuM7C8f3tsSYhOXYHjDbsZHk5RmWXdd.";s:4:"role";s:5:"admin";s:10:"created_at";s:19:"2026-03-27 20:24:45";}flash|a:2:{s:4:"type";s:7:"success";s:7:"message";s:18:"Connexion reussie.";}

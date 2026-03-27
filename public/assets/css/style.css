@@ -1,0 +1,456 @@
+/* AUTO-COMMENT: Fichier public\assets\css\style.css - styles CSS. */
+:root {
+    --ink: #201610;
+    --paper: rgba(255, 250, 243, 0.9);
+    --paper-strong: rgba(255, 247, 236, 0.97);
+    --accent: #b63b12;
+    --accent-dark: #81290e;
+    --secondary: #194b3c;
+    --danger: #9f1f1f;
+    --warning: #9a5a08;
+    --line: rgba(42, 29, 19, 0.15);
+    --shadow: 0 14px 30px rgba(0, 0, 0, 0.22);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    color: var(--ink);
+    font-family: 'Franklin Gothic Book', 'Segoe UI', sans-serif;
+    line-height: 1.5;
+    position: relative;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background-image: var(--page-bg-image, linear-gradient(145deg, #1f5d4b, #8c2f1a));
+    background-size: cover;
+    background-position: center;
+    filter: saturate(1.05);
+}
+
+body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(180deg, rgba(9, 8, 8, 0.2), rgba(9, 8, 8, 0.35));
+}
+
+body.page-index::after {
+    background: linear-gradient(180deg, rgba(9, 8, 8, 0.08), rgba(9, 8, 8, 0.18));
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+    margin-top: 0;
+}
+
+a {
+    color: var(--secondary);
+}
+
+.site-header {
+    margin: 1rem auto;
+    width: min(1200px, 95%);
+    background: var(--paper-strong);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    padding: 1.1rem 1.4rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.brand-title {
+    margin: 0;
+    color: var(--accent-dark);
+    letter-spacing: 1px;
+}
+
+.brand-subtitle {
+    margin: 0.25rem 0 0;
+    color: #4e3e33;
+    font-size: 0.95rem;
+}
+
+.main-nav {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.main-nav a,
+.nav-user {
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 0.45rem 0.95rem;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.72);
+    color: #1f1b18;
+    font-size: 0.92rem;
+}
+
+.main-nav a:hover {
+    background: #fff;
+    border-color: rgba(31, 28, 24, 0.3);
+}
+
+.site-main {
+    width: min(1200px, 95%);
+    margin: 0 auto 5rem;
+}
+
+.panel,
+.hero {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    padding: 1.35rem;
+    margin-bottom: 1.2rem;
+}
+
+body.page-index .hero {
+    background: rgba(255, 250, 243, 0.38);
+    border-color: rgba(255, 255, 255, 0.45);
+}
+
+.panel.narrow {
+    max-width: 640px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero {
+    min-height: 280px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, rgba(255, 250, 238, 0.15), rgba(20, 12, 8, 0.35));
+}
+
+body.page-index .hero::before {
+    background: linear-gradient(120deg, rgba(255, 250, 238, 0.05), rgba(20, 12, 8, 0.12));
+}
+
+.hero-overlay {
+    position: relative;
+    max-width: 700px;
+}
+
+.hero-actions,
+.actions-row,
+.table-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.actions-row {
+    margin-top: 1rem;
+}
+
+.panel-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn {
+    border: none;
+    border-radius: 999px;
+    padding: 0.52rem 1rem;
+    text-decoration: none;
+    color: #fff;
+    background: var(--accent);
+    cursor: pointer;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn:hover {
+    background: var(--accent-dark);
+}
+
+.btn-secondary {
+    background: var(--secondary);
+}
+
+.btn-secondary:hover {
+    background: #0f352b;
+}
+
+.btn-danger {
+    background: var(--danger);
+}
+
+.btn-danger:hover {
+    background: #7d1313;
+}
+
+.btn-warning {
+    background: var(--warning);
+}
+
+.btn-warning:hover {
+    background: #714105;
+}
+
+form {
+    margin: 0;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 0.35rem;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 0.6rem 0.75rem;
+    margin-bottom: 0.75rem;
+    font: inherit;
+    color: var(--ink);
+    background: rgba(255, 255, 255, 0.85);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.inline-form {
+    display: flex;
+    gap: 0.45rem;
+    align-items: center;
+}
+
+.inline-form input[type='number'] {
+    width: 84px;
+    margin-bottom: 0;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.76);
+    border: 1px solid var(--line);
+}
+
+th,
+td {
+    border-bottom: 1px solid var(--line);
+    padding: 0.62rem;
+    text-align: left;
+    vertical-align: top;
+    white-space: nowrap;
+}
+
+th {
+    background: rgba(25, 75, 60, 0.1);
+}
+
+.table-thumb {
+    width: 66px;
+    height: 44px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.product-card {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 0.8rem;
+    background: rgba(255, 255, 255, 0.82);
+}
+
+.product-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.comment-item {
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 0.8rem;
+    margin-bottom: 0.75rem;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 0.8rem;
+}
+
+.stat-card {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.flash {
+    border-radius: 12px;
+    padding: 0.7rem 0.9rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.flash-success {
+    background: rgba(46, 127, 91, 0.16);
+    border: 1px solid rgba(33, 90, 65, 0.3);
+}
+
+.flash-error {
+    background: rgba(165, 39, 39, 0.12);
+    border: 1px solid rgba(138, 24, 24, 0.26);
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 999px;
+    padding: 0.26rem 0.65rem;
+    font-weight: 700;
+    border: 1px solid transparent;
+}
+
+.status-pending {
+    background: rgba(154, 90, 8, 0.12);
+    color: #6d3f05;
+    border-color: rgba(154, 90, 8, 0.28);
+}
+
+.status-approved {
+    background: rgba(38, 119, 75, 0.12);
+    color: #184b2e;
+    border-color: rgba(38, 119, 75, 0.28);
+}
+
+.status-rejected {
+    background: rgba(159, 31, 31, 0.12);
+    color: #691515;
+    border-color: rgba(159, 31, 31, 0.28);
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 1rem;
+}
+
+.modal.is-open {
+    display: flex;
+}
+
+.modal-panel {
+    width: min(420px, 100%);
+    background: #fffaf2;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    padding: 1.1rem;
+}
+
+.modal-actions {
+    margin-top: 1rem;
+    display: flex;
+    gap: 0.5rem;
+    justify-content: flex-end;
+}
+
+.site-footer {
+    width: min(1200px, 95%);
+    margin: 0 auto 1.2rem;
+    text-align: center;
+    color: #fff9f2;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+
+@media (max-width: 768px) {
+    .site-header {
+        padding: 0.9rem;
+    }
+
+    .brand-subtitle {
+        display: none;
+    }
+
+    .main-nav {
+        width: 100%;
+    }
+
+    .main-nav a,
+    .nav-user {
+        font-size: 0.85rem;
+    }
+
+    .panel,
+    .hero {
+        padding: 1rem;
+    }
+
+    th,
+    td {
+        white-space: normal;
+    }
+
+    .table-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}

@@ -1,0 +1,16 @@
+# AUTO-COMMENT: Fichier .htaccess - regles Apache.
+RewriteEngine On
+
+# Root request should open the app entry point.
+RewriteRule ^$ index.php [L]
+
+# Optional clean URLs: /menu -> public/index.php?action=menu
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([a-zA-Z0-9_-]+)$ public/index.php?action=$1 [QSA,L]
+
+# Security
+RedirectMatch 403 ^/config/.*$
+RedirectMatch 403 ^/controllers/.*$
+RedirectMatch 403 ^/models/.*$
+RedirectMatch 403 ^/views/.*$
